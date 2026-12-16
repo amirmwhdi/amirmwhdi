@@ -12,4 +12,10 @@ A personal portfolio built as an interactive desktop, with draggable windows, Sp
 
 <!-- contributions:start -->
 
+## Top projects I’ve contributed to
+
+Public repositories where I have a merged pull request, ranked by stars.
+
+- [TssHack/vispar](https://github.com/TssHack/vispar) · ★ 78
+
 <!-- contributions:end -->
