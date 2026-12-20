@@ -1,3 +1,12 @@
+<p>
+  <a href="https://github.com/amirmwhdi">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amirmwhdi/amirmwhdi/main/assets/activity-dark.svg">
+      <img alt="My GitHub contributions over the last 12 months" src="https://raw.githubusercontent.com/amirmwhdi/amirmwhdi/main/assets/activity-light.svg" width="100%">
+    </picture>
+  </a>
+</p>
+
 <a href="https://amirmahdi.cv">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amirmwhdi/amirmwhdi/main/assets/hero-dark.svg">
