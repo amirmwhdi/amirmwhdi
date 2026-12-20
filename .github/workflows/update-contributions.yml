@@ -2,7 +2,8 @@ name: Update profile contributions
 
 on:
   schedule:
-    - cron: '23 7 * * 1'
+    # Every day at 05:30 UTC, which is 09:00 in Iran.
+    - cron: '30 5 * * *'
   workflow_dispatch:
 
 permissions:
@@ -23,7 +24,7 @@ jobs:
           script: |
             const { owner, repo } = context.repo;
             const query = `is:pr is:merged is:public author:${owner} -user:${owner}`;
-            const repositories = new Set();
+            const mergedCounts = new Map();
             const pageSize = 100;
             let totalCount;
 
@@ -40,31 +41,49 @@ jobs:
               for (const result of data.items) {
                 const [, , repoOwner, repoName] = new URL(result.repository_url).pathname.split('/');
                 if (repoOwner.toLowerCase() !== owner.toLowerCase()) {
-                  repositories.add(`${repoOwner}/${repoName}`);
+                  const fullName = `${repoOwner}/${repoName}`;
+                  mergedCounts.set(fullName, (mergedCounts.get(fullName) ?? 0) + 1);
                 }
               }
             }
 
             const projects = [];
-            for (const fullName of repositories) {
+            for (const [fullName, merged] of mergedCounts) {
               const [repoOwner, repoName] = fullName.split('/');
               const { data } = await github.rest.repos.get({ owner: repoOwner, repo: repoName });
               if (!data.private && data.owner.login.toLowerCase() !== owner.toLowerCase()) {
-                projects.push(data);
+                projects.push({ ...data, merged });
               }
             }
+
+            // Descriptions are written by other people, so show them as plain text only.
+            const plain = (text) => {
+              const characters = [...text.replace(/\s+/g, ' ').trim()];
+              const short = characters.length > 120 ? `${characters.slice(0, 119).join('').trimEnd()}…` : characters.join('');
+              return short
+                .replace(/[\\`*_{}[\]()#+!|~:@$]/g, '\\$&')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;');
+            };
+            const row = (project) => {
+              const description = project.description ? `<br>${plain(project.description)}` : '';
+              const pulls = `${project.html_url}/pulls?q=is%3Apr+is%3Amerged+author%3A${owner}`;
+              const stars = project.stargazers_count.toLocaleString('en-US');
+              return `| **[${plain(project.full_name)}](${project.html_url})**${description} | ★ ${stars} | [${project.merged} merged](${pulls}) |`;
+            };
 
             const ranked = projects
               .sort((a, b) => b.stargazers_count - a.stargazers_count || a.full_name.localeCompare(b.full_name))
               .slice(0, 10);
             const section = ranked.length ? [
-              '## Top projects I’ve contributed to',
+              '## Open source projects I’ve worked on',
               '',
-              'Public repositories where I have a merged pull request, ranked by stars.',
+              'I’ve also contributed to these projects. The list is sorted by stars and refreshed every day.',
               '',
-              ...ranked.map(project =>
-                `- [${project.full_name}](${project.html_url}) · ★ ${project.stargazers_count.toLocaleString('en-US')}`
-              ),
+              '| Project | Stars | My pull requests |',
+              '| :-- | --: | --: |',
+              ...ranked.map(row),
             ].join('\n') : '';
 
             const path = 'README.md';
