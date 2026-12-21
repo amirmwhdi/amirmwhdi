@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 300" width="840" height="300" role="img" aria-labelledby="t d">
-  <title id="t">268 contributions in the last year</title>
-  <desc id="d">current streak 1 day · longest 3 days · best day 59 on Dec 1, 2026 · 0.7 a day</desc>
+  <title id="t">277 contributions in the last year</title>
+  <desc id="d">current streak 2 days · longest 3 days · best day 59 on Dec 1, 2026 · 0.8 a day</desc>
   <style>
     text { font: 12px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; fill: #6e6e73; }
     .c { font-size: 15px; fill: #1d1d1f; }
@@ -76,9 +76,9 @@
   <g class="in" style="animation-delay:1.18s"><rect class="l0" x="752" y="120" width="11" height="11" rx="2.5"/><rect class="l1" x="752" y="134" width="11" height="11" rx="2.5"/><rect class="l4" x="752" y="148" width="11" height="11" rx="2.5"/><rect class="l4" x="752" y="162" width="11" height="11" rx="2.5"/><rect class="l0" x="752" y="176" width="11" height="11" rx="2.5"/><rect class="l0" x="752" y="190" width="11" height="11" rx="2.5"/><rect class="l0" x="752" y="204" width="11" height="11" rx="2.5"/></g>
   <g class="in" style="animation-delay:1.20s"><rect class="l0" x="766" y="120" width="11" height="11" rx="2.5"/><rect class="l0" x="766" y="134" width="11" height="11" rx="2.5"/><rect class="l0" x="766" y="148" width="11" height="11" rx="2.5"/><rect class="l0" x="766" y="162" width="11" height="11" rx="2.5"/><rect class="l0" x="766" y="176" width="11" height="11" rx="2.5"/><rect class="l0" x="766" y="190" width="11" height="11" rx="2.5"/><rect class="l0" x="766" y="204" width="11" height="11" rx="2.5"/></g>
   <g class="in" style="animation-delay:1.22s"><rect class="l0" x="780" y="120" width="11" height="11" rx="2.5"/><rect class="l0" x="780" y="134" width="11" height="11" rx="2.5"/><rect class="l0" x="780" y="148" width="11" height="11" rx="2.5"/><rect class="l2" x="780" y="162" width="11" height="11" rx="2.5"/><rect class="l0" x="780" y="176" width="11" height="11" rx="2.5"/><rect class="l0" x="780" y="190" width="11" height="11" rx="2.5"/><rect class="l0" x="780" y="204" width="11" height="11" rx="2.5"/></g>
-  <g class="in" style="animation-delay:1.24s"><rect class="l3" x="794" y="120" width="11" height="11" rx="2.5"/></g>
-  <text class="c" x="30" y="252"><tspan class="a">268</tspan> contributions in the last year</text>
-  <text x="30" y="276">current streak 1 day · longest 3 days · best day 59 on Dec 1, 2026 · 0.7 a day</text>
+  <g class="in" style="animation-delay:1.24s"><rect class="l3" x="794" y="120" width="11" height="11" rx="2.5"/><rect class="l2" x="794" y="134" width="11" height="11" rx="2.5"/></g>
+  <text class="c" x="30" y="252"><tspan class="a">277</tspan> contributions in the last year</text>
+  <text x="30" y="276">current streak 2 days · longest 3 days · best day 59 on Dec 1, 2026 · 0.8 a day</text>
   <text x="694" y="252" text-anchor="end">Less</text>
   <rect class="l0" x="702" y="242" width="11" height="11" rx="2.5"/><rect class="l1" x="716" y="242" width="11" height="11" rx="2.5"/><rect class="l2" x="730" y="242" width="11" height="11" rx="2.5"/><rect class="l3" x="744" y="242" width="11" height="11" rx="2.5"/><rect class="l4" x="758" y="242" width="11" height="11" rx="2.5"/>
   <text x="778" y="252">More</text>
