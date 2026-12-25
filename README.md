@@ -40,6 +40,6 @@ I’ve also contributed to these projects. The list is sorted by stars and refre
 
 | Project | Stars | My pull requests |
 | :-- | --: | --: |
-| **[TssHack/vispar](https://github.com/TssHack/vispar)**<br>Vispar\: movie and series app for Android, iOS, Web, Android TV and desktop | ★ 81 | [24 merged](https://github.com/TssHack/vispar/pulls?q=is%3Apr+is%3Amerged+author%3Aamirmwhdi) |
+| **[TssHack/vispar](https://github.com/TssHack/vispar)**<br>Vispar\: movie and series app for Android, iOS, Web, Android TV and desktop | ★ 82 | [24 merged](https://github.com/TssHack/vispar/pulls?q=is%3Apr+is%3Amerged+author%3Aamirmwhdi) |
 
 <!-- contributions:end -->
